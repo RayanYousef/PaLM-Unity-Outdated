@@ -1,4 +1,4 @@
-# PaLM (Unity)
+# [OUTDATED] PaLM (Unity)
 
 > **⚠️ Outdated.** Google has replaced the PaLM service with Gemini, so this project is kept for reference only.
 
@@ -13,4 +13,4 @@ To get started, simply obtain an API key from Google's Generative AI Developers.
 ****Detailed Documentation:**** <br/> Each setting is comprehensively explained, ensuring you understand their purpose and how to leverage them effectively in your Unity project.
 
 <br/>Video: https://drive.google.com/file/d/1S2ixr3f9Zy840Ygx4VWwsKfLWk6GO8AR/view?usp=drive_link <br/> <br/>
-![alt text](https://github.com/RayanYousef/PaLM-Unity-/blob/main/Misc/APIKey.jpg?raw=true)
+![alt text](https://github.com/RayanYousef/PaLM-Unity-Outdated/blob/main/Misc/APIKey.jpg?raw=true)
