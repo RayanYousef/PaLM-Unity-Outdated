@@ -1,4 +1,7 @@
 # PaLM (Unity)
+
+> **⚠️ Outdated.** Google has replaced the PaLM service with Gemini, so this project is kept for reference only.
+
 ### Description:
 This repository facilitates the integration of Google's PaLM with Unity.<br/>
 PaLM empowers your Unity projects with advanced language generation capabilities.<br/> 
